@@ -70,50 +70,19 @@ A **comunicação** vai muito além de posts no Instagram. Ela envolve linguagem
 #Pricing Section
 # INVESTIMENTO - PERSONAL AUTHORITY
 
-## 💰 **ESCOLHA SEU PLANO DE TRANSFORMAÇÃO**
+## 💰 **ESCOLHA SEU PLANO**
 
-*Dois caminhos para construir sua autoridade digital. Mesmo conteúdo, mesma qualidade, condições especiais.*
-
----
 
 ## 🏆 **PLANO SINGLE**
-*Para quem prefere a jornada individual*
-
 ### **R$ 897,00**
-
-✅ **Acesso completo à imersão de 2 dias**  
-✅ **Todos os 8 módulos práticos**  
-✅ **Material de apoio completo (workbook + templates)**  
-✅ **Coffee breaks e almoços inclusos**  
-✅ **Certificado de participação**  
-✅ **30 dias no grupo exclusivo WhatsApp**  
-✅ **2 mentorias individuais de 30min (pós-evento)**  
-✅ **Acesso às gravações complementares**  
-
-### **💳 Formas de Pagamento:**
-- **À vista no PIX**: R$ 807,30 *(10% de desconto)*
-- **Cartão**: até 10x de R$ 89,70 sem juros
-- **Boleto**: R$ 897,00 à vista
 
 ---
 
 ## 👥 **PLANO DUO** ⭐ *MAIS POPULAR*
-*Traga um parceiro e economizem juntos*
-
 ### **R$ 697,00** *cada participante*
 *(Total: R$ 1.394 para 2 pessoas)*
 
-✅ **Tudo do Plano Single para AMBOS os participantes**  
-✅ **Economia de R$ 400 no total**  
-✅ **Networking estratégico entre parceiros**  
-✅ **Possibilidade de parcerias futuras**  
-✅ **Troca de experiências durante os exercícios**  
-✅ **Apoio mútuo na implementação pós-evento**  
 
-### **💳 Formas de Pagamento:**
-- **À vista no PIX**: R$ 627,30 *cada* *(10% de desconto)*
-- **Cartão**: até 10x de R$ 69,70 *cada* sem juros
-- **Boleto**: R$ 697,00 *cada* à vista
 
 ---
 
@@ -123,65 +92,16 @@ A **comunicação** vai muito além de posts no Instagram. Ela envolve linguagem
 |---|---|---|
 | **Preço por pessoa** | R$ 897 | R$ 697 |
 | **Economia** | - | R$ 200 por pessoa |
-| **Conteúdo** | Completo | Completo |
-| **Suporte pós-evento** | ✅ | ✅ |
-| **Networking** | Com toda turma | + Parceiro estratégico |
-| **Implementação** | Individual | Apoio mútuo |
 
 ---
 
-## ⚡ **CONDIÇÕES ESPECIAIS**
+## 🔥 **ÚLTIMOS DIAS - LOTE PROMOCIONAL**
 
-### **🏃‍♂️ EARLY BIRD - LOTE PROMOCIONAL**
-*Apenas para as primeiras 20 inscrições*
-
-- **10% desconto adicional** para pagamento à vista
-- **Taxa de matrícula GRÁTIS** (economia de R$ 97)
-- **Bônus exclusivo**: E-book "30 Ideias de Conteúdo para Tatuadores"
-
-### **🤝 GARANTIA PERSONAL AUTHORITY**
-- **7 dias para cancelamento** com reembolso total
-- **Política transparente** sem pegadinhas
-- **Satisfação garantida** ou seu dinheiro de volta
-
-### **💎 UPGRADE VIP** *(Opcional após inscrição)*
-- **Sessão de fotos profissional** durante o evento
-- **Lugares na primeira fila** garantidos
-- **1 mentoria extra** de 60min exclusiva
-- **Material físico premium** entregue em casa
-- **Valor adicional**: R$ 297
-
----
-
-## 🎁 **VALOR TOTAL DO QUE VOCÊ RECEBE:**
-
-- ✅ **16h de treinamento intensivo**: R$ 1.600
-- ✅ **Material didático completo**: R$ 197
-- ✅ **2 mentorias individuais**: R$ 398
-- ✅ **30 dias de suporte**: R$ 197
-- ✅ **Templates e ferramentas**: R$ 297
-- ✅ **Networking com profissionais**: R$ 497
-
-### **💰 VALOR TOTAL: R$ 3.186**
-### **⚡ SEU INVESTIMENTO: A partir de R$ 627** *(Plano Duo à vista)*
-
----
-
-## 🚨 **VAGAS LIMITADAS**
-
-**Apenas 30 vagas disponíveis** para garantir qualidade do networking e atenção individualizada.
-
-**Restam apenas:** `[CONTADOR DINÂMICO]` vagas
-
----
-
-## 🔥 **ÚLTIMAS HORAS - LOTE PROMOCIONAL**
-
-Após **[DATA]**, os valores retornam ao preço cheio:
+Após **12/08**, os valores retornam ao preço cheio:
 - **Single**: R$ 1.197
 - **Duo**: R$ 897 cada
 
-**⏰ GARANTE SUA VAGA AGORA COM DESCONTO MÁXIMO**
+**⏰ GARANTA SUA VAGA AGORA COM DESCONTO MÁXIMO**
 
 ---
 
@@ -197,10 +117,7 @@ Após **[DATA]**, os valores retornam ao preço cheio:
 🔥 GARANTIR MINHA VAGA AGORA
 ```
 
-### **COPY DE APOIO:**
-*Apenas 30 vagas disponíveis. Transforme sua marca pessoal em 2 dias.*
 
----
 
 ## ⚡ **CTA SEÇÃO DE PREÇOS**
 
@@ -208,11 +125,11 @@ Após **[DATA]**, os valores retornam ao preço cheio:
 ```
 ✅ ESCOLHER PLANO SINGLE
 ```
-*Comece sua transformação individual*
+
 
 ### **PLANO DUO:**
 ```
-👥 GARANTIR PLANO DUO - MAIS POPULAR
+👥 GARANTIR PLANO DUO - MAIS ECONOMIA
 ```
 *Economize R$ 200 por pessoa*
 
@@ -250,138 +167,7 @@ Após **[DATA]**, os valores retornam ao preço cheio:
 ```
 
 ### **COPY DE APOIO:**
-*Últimas horas do lote promocional. Após [DATA], preço aumenta para R$ 1.197*
-
----
-
-## 🎁 **CTA DE BÔNUS** *(Seção Early Bird)*
-
-### **BOTÃO ESPECIAL:**
-```
-🏃‍♂️ APROVEITAR EARLY BIRD
-```
-
-### **COPY DE APOIO:**
-*Primeiras 20 inscrições ganham bônus exclusivo + desconto adicional*
-
----
-
-## 💎 **CTA UPGRADE VIP** *(Opcional)*
-
-### **BOTÃO UPGRADE:**
-```
-⭐ QUERO O UPGRADE VIP
-```
-
-### **COPY DE APOIO:**
-*Sessão de fotos + mentoria extra + lugares VIP por apenas R$ 297*
-
----
-
-## 🤝 **CTA DE GARANTIA** *(Seção de Objeções)*
-
-### **BOTÃO CONFIANÇA:**
-```
-✅ INSCREVER COM GARANTIA TOTAL
-```
-
-### **COPY DE APOIO:**
-*7 dias para cancelamento com reembolso completo. Sem pegadinhas.*
-
----
-
-## 📱 **CTA MOBILE-FRIENDLY**
-
-### **VERSÃO WHATSAPP:**
-```
-💬 TIRAR DÚVIDAS NO WHATSAPP
-```
-*Fale direto com nossa equipe*
-
-### **VERSÃO RESERVA:**
-```
-🔒 RESERVAR VAGA (SINAL R$ 197)
-```
-*Complete o pagamento até 7 dias antes do evento*
-
----
-
-## 🎯 **MICRO-CTAS ESTRATÉGICOS**
-
-### **Durante o Texto:**
-- *"Veja a agenda completa abaixo ↓"*
-- *"Confira os depoimentos reais ↓"*  
-- *"Compare os planos disponíveis ↓"*
-- *"Garante sua vaga antes que esgote ↓"*
-
-### **Social Proof:**
-- *"Junte-se aos +200 tatuadores já transformados"*
-- *"Seja o próximo case de sucesso"*
-- *"Faça parte do grupo seleto"*
-
----
-
-## 🚨 **SEQUÊNCIA DE CTAS PÁGINA COMPLETA**
-
-### **POSICIONAMENTO ESTRATÉGICO:**
-
-1. **Hero Section**: CTA principal forte
-2. **Após Benefícios**: CTA de valor  
-3. **Após Agenda**: CTA de conteúdo
-4. **Seção Preços**: CTAs específicos por plano
-5. **Urgência**: CTA de escassez
-6. **Garantia**: CTA de confiança
-7. **Rodapé**: CTA final de recuperação
-
-### **CORES SUGERIDAS:**
-- **CTA Primário**: Fundo laranja/vermelho (#FF6B35)
-- **CTA Secundário**: Fundo verde (#28A745)  
-- **CTA Urgência**: Fundo vermelho pulsante (#DC3545)
-- **CTA Garantia**: Fundo azul confiança (#007BFF)
-
----
-
-## 💡 **COPY DE APOIO PARA CTAS**
-
-### **Elementos de Conversão:**
-- ✅ **Scarcity**: "Apenas X vagas restantes"
-- ✅ **Urgency**: "Últimas horas", "Termina em"  
-- ✅ **Authority**: "Método comprovado"
-- ✅ **Social Proof**: "+200 tatuadores transformados"
-- ✅ **Risk Reversal**: "Garantia de 7 dias"
-- ✅ **Benefit**: "Transforme em 2 dias"
-
-### **Power Words:**
-- 🔥 **GARANTIR** (posse)
-- ⚡ **TRANSFORMAR** (mudança)
-- 🎯 **CONQUISTAR** (resultado)  
-- 💰 **ECONOMIZAR** (benefício)
-- 🚀 **ACELERAR** (velocidade)
-- ✅ **DOMINAR** (controle)
-
----
-
-*Cada CTA deve ser testado A/B para otimização contínua de conversão.*
-
-# GARANTIA E FAQs - PERSONAL AUTHORITY
-
-## 🛡️ **NOSSA GARANTIA INCONDICIONAL**
-
-### **💯 GARANTIA PERSONAL AUTHORITY - 7 DIAS**
-
-**Sua satisfação é nossa prioridade absoluta.**
-
-Se por qualquer motivo você não ficar **100% satisfeito** com a Personal Authority, basta nos comunicar até **7 dias antes do evento** e devolvemos **todo seu investimento**.
-
-✅ **Sem perguntas difíceis**  
-✅ **Sem burocracia**  
-✅ **Reembolso em até 5 dias úteis**  
-✅ **Política transparente**  
-
-**Por que oferecemos essa garantia?**  
-Porque temos **absoluta confiança** na qualidade do nosso conteúdo e na transformação que você vai experimentar. Mais de 200 tatuadores já passaram por nossos treinamentos e **98% recomendam** para outros profissionais.
-
-*Seu único risco é continuar onde está.*
+*Últimos dias do lote promocional. Após 12/08, preço aumenta para R$ 1.197*
 
 ---
 
@@ -433,46 +219,6 @@ Sim, todos os participantes recebem certificado digital de participação da Per
 **❓ E se eu morar em outra cidade?**  
 A imersão é presencial, então você precisará se deslocar. Recomendamos reservar hospedagem próxima ao local. Podemos indicar hotéis parceiros com desconto.
 
----
-
-### **🎁 SOBRE CONTEÚDO E SUPORTE**
-
-**❓ Vou receber o material do curso?**  
-Sim! Você recebe workbook físico durante o evento + todos os templates digitais, checklists e materiais complementares por email.
-
-**❓ Como funciona o suporte pós-evento?**  
-Por 30 dias você tem acesso ao grupo exclusivo no WhatsApp + 2 mentorias individuais de 30min cada (agendamento livre via calendário online).
-
-**❓ Vou ter acesso às gravações?**  
-O evento é presencial e não é gravado por questões de privacidade dos participantes. Porém, você recebe gravações complementares sobre temas específicos.
-
-**❓ E se eu não conseguir implementar sozinho?**  
-Por isso oferecemos 30 dias de suporte + mentorias individuais. Nossa experiência mostra que quem participa presencialmente tem **87% mais chance** de implementar do que cursos online.
-
----
-
-### **🔧 SOBRE FERRAMENTAS**
-
-**❓ Preciso de algum software específico?**  
-Não. Trabalhamos com ferramentas gratuitas e acessíveis. Se indicarmos alguma ferramenta paga, sempre apresentamos alternativas gratuitas.
-
-**❓ Preciso levar notebook?**  
-Sim, recomendamos trazer notebook ou tablet para os exercícios práticos. Também vale o smartphone para algumas atividades.
-
-**❓ Como fica meu Instagram durante a implementação?**  
-Você aprende a otimizar sem "quebrar" o que já funciona. As mudanças são estratégicas e graduais, mantendo sua essência e estilo.
-
----
-
-### **👥 SOBRE NETWORKING**
-
-**❓ Posso fazer parcerias com outros participantes?**  
-Sim! Incentivamos networking e parcerias. Muitos participantes formam grupos de apoio e colaborações após o evento.
-
-**❓ O evento é focado em algum estilo específico de tatuagem?**  
-Não. Atendemos tatuadores de todos os estilos: realismo, tradicional, fine line, aquarela, blackwork, etc. As estratégias se aplicam universalmente.
-
----
 
 ### **🚨 AINDA TEM DÚVIDAS?**
 
@@ -488,27 +234,6 @@ Horário: Segunda a sexta, 9h às 18h
 ```
 
 ---
-
-## 🎯 **ÚLTIMA CHAMADA**
-
-Se você chegou até aqui, é porque realmente quer **transformar sua marca pessoal**. 
-
-**A pergunta não é SE você vai investir em marketing pessoal.**  
-**A pergunta é QUANDO.**
-
-Você pode continuar competindo por preço, dependendo só de indicações e vendo outros tatuadores lotarem a agenda enquanto você luta por clientes...
-
-**OU**
-
-Pode decidir HOJE ser referência no seu nicho, construir uma marca forte e ter uma agenda consistentemente lotada.
-
-**A escolha é sua. As vagas são limitadas.**
-
-```
-🔥 GARANTIR MINHA VAGA AGORA
-```
-
-*Sua marca pessoal é o investimento mais importante da sua carreira.*
 
 # QUEM CONDUZ A IMERSÃO - PERSONAL AUTHORITY
 
@@ -527,26 +252,6 @@ Ele é **[breve background - ex: tatuador há X anos, empreendedor, especialista
 
 Depois de **[X anos]** ajudando tatuadores a construírem marcas pessoais sólidas, **[Nome]** já impactou mais de **200 profissionais** em todo Brasil, gerando milhões em faturamento adicional para seus mentorados.
 
----
-
-## 🏆 **RESULTADOS COMPROVADOS**
-
-### **📊 NÚMEROS QUE FALAM POR SI:**
-- ✅ **+200 tatuadores** transformados
-- ✅ **+R$ 2,5 milhões** gerados pelos alunos
-- ✅ **98% de aprovação** nos treinamentos
-- ✅ **87% dos alunos** aumentam faturamento em 60 dias
-- ✅ **+15.000 seguidores** conquistados pelos participantes
-
-### **🎖️ RECONHECIMENTO:**
-- 🥇 **Top 10** consultores de marketing para tatuadores no Brasil
-- 📺 **Palestrante** em +20 convenções de tatuagem
-- 📚 **Autor** do e-book "Marketing para Tatuadores" (+50mil downloads)
-- 🎤 **Mentor** de tatuadores que faturam +R$ 50k/mês
-
----
-
-## 💡 **POR QUE [NOME] ENTENDE SUA REALIDADE**
 
 ### **🎨 VIVÊNCIA NO UNIVERSO DA TATUAGEM:**
 - **[X anos]** de experiência no mercado de tatuagem
@@ -560,139 +265,7 @@ Depois de **[X anos]** ajudando tatuadores a construírem marcas pessoais sólid
 - **Metodologia própria:** Personal Authority System™
 - **Casos reais:** Portfolio com +50 cases documentados
 
----
 
-## 🗣️ **O QUE OS ALUNOS FALAM**
-
-> *"[Nome] foi o único que realmente entendeu como funciona o mundo da tatuagem. Não veio com fórmula mágica, mas com estratégia real que funcionou."*  
-**— João Silva, Tatuador em SP** *(+300% seguidores em 3 meses)*
-
-> *"Sai da imersão com um plano claro e já no primeiro mês lotei minha agenda. Melhor investimento que fiz na minha carreira."*  
-**— Maria Santos, Tattoo Artist RJ** *(Aumentou ticket médio em 150%)*
-
-> *"Finalmente alguém que fala português, não 'marketês'. Aprendi mais em 2 dias do que em anos tentando sozinha."*  
-**— Carlos Lima, Tatuador MG** *(Saiu de 2k para 15k seguidores)*
-
----
-
-## 📚 **METODOLOGIA EXCLUSIVA**
-
-### **🔬 PERSONAL AUTHORITY SYSTEM™**
-
-**[Nome]** desenvolveu um sistema exclusivo baseado em **3 pilares fundamentais:**
-
-1. **🎯 POSICIONAMENTO ESTRATÉGICO**  
-   Como se tornar referência no seu nicho específico
-
-2. **💬 COMUNICAÇÃO MAGNÉTICA**  
-   Linguagem que conecta, persuade e converte
-
-3. **📈 IMPLEMENTAÇÃO SISTEMÁTICA**  
-   Processo step-by-step para resultados consistentes
-
-**Não é teoria:** cada estratégia foi **testada e validada** com dezenas de tatuadores em diferentes estilos e regiões do Brasil.
-
----
-
-## 🎓 **FORMAÇÃO E CREDENCIAIS**
-
-### **📜 FORMAÇÃO ACADÊMICA:**
-- **[Formação principal]** - [Universidade]
-- **MBA/Especialização** em Marketing Digital - [Instituição]
-- **Certificações internacionais:** [Google, Facebook, HubSpot, etc.]
-
-### **🏢 EXPERIÊNCIA PROFISSIONAL:**
-- **[X anos]** como consultor de marketing
-- **Ex-[cargo]** em [empresa relevante]
-- **Fundador** da [empresa/consultoria]
-- **Palestrante** em [eventos relevantes]
-
-### **📖 PRODUÇÃO DE CONTEÚDO:**
-- **+500 artigos** sobre marketing para tatuadores
-- **Podcast semanal** com +100 episódios
-- **Canal no YouTube** com +50k inscritos
-- **Newsletter** com +20k assinantes
-
----
-
-## 🤝 **MISSÃO PESSOAL**
-
-*"Minha missão é acabar com o mito de que tatuador talentoso precisa passar aperto. Todo artista merece viver dignamente da sua arte, e meu papel é mostrar como construir uma marca pessoal que honre tanto o talento quanto o negócio."*
-
-**— [Nome do Instrutor]**
-
----
-
-## 🏆 **CASES DE SUCESSO EXCLUSIVOS**
-
-### **📈 TRANSFORMAÇÕES DOCUMENTADAS:**
-
-**🎯 Case 1: [Nome do Aluno]**  
-- **Antes:** 800 seguidores, agenda esvaziando
-- **Depois:** 8.500 seguidores, fila de espera de 2 meses
-- **Tempo:** 4 meses de implementação
-- **Estilo:** Realismo
-
-**🎯 Case 2: [Nome do Aluno]**  
-- **Antes:** Cobrando R$ 80/hora, clientes regateando
-- **Depois:** R$ 200/hora, clientes pagando sem questionar
-- **Tempo:** 2 meses de repositionamento
-- **Estilo:** Fine Line
-
-**🎯 Case 3: [Nome do Aluno]**  
-- **Antes:** Dependia 100% de indicação
-- **Depois:** 70% dos clientes vêm das redes sociais
-- **Tempo:** 3 meses de estratégia digital
-- **Estilo:** Tradicional
-
----
-
-## 🎯 **POR QUE ESCOLHER [NOME] COMO MENTOR**
-
-✅ **Conhece sua realidade:** Viveu os mesmos desafios que você  
-✅ **Resultados comprovados:** +200 tatuadores transformados  
-✅ **Método exclusivo:** Personal Authority System™  
-✅ **Suporte real:** Não abandona após o curso  
-✅ **Linguagem clara:** Sem "marketês", só estratégias práticas  
-✅ **Rede de contatos:** Conecta você com outros profissionais  
-
----
-
-## 📞 **CONECTE-SE COM [NOME]**
-
-### **🌐 REDES SOCIAIS:**
-- **Instagram:** [@nomedoconsultor] - 25k seguidores
-- **YouTube:** [Canal Personal Authority] - 50k inscritos  
-- **LinkedIn:** [Nome Completo] - Especialista em Marca Pessoal
-- **Podcast:** "Marketing para Tatuadores" - +100 episódios
-
-### **📚 CONTEÚDO GRATUITO:**
-- **E-book:** "10 Erros que Todo Tatuador Comete no Instagram"
-- **Webinar:** "Como Lotei Minha Agenda Usando Stories"
-- **Checklist:** "Perfil no Instagram que Converte"
-
----
-
-## 💪 **COMPROMETIMENTO PESSOAL**
-
-*"Quando você se inscreve na Personal Authority, não está apenas comprando um curso. Está ganhando um mentor comprometido com seu sucesso. Meu compromisso é garantir que você saia daqui com todas as ferramentas para construir uma marca pessoal sólida e lucrativa."*
-
-**Você não estará sozinho nessa jornada.**
-
----
-
-### 🚀 **PRONTO PARA SER MENTORADO POR QUEM JÁ TRANSFORMOU +200 TATUADORES?**
-
-```
-🔥 GARANTIR MINHA VAGA COM [NOME]
-```
-
-*Sua transformação começa com o mentor certo.*
-
-
-# TEXTO PROVOCADOR - PERSONAL AUTHORITY
-
-## 🎯 **ESSA IMERSÃO NÃO É PARA TODO MUNDO**
 
 ### **ANTES DE SE INSCREVER, PRECISO SER BRUTALMENTE HONESTO COM VOCÊ**
 

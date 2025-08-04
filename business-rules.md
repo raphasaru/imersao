@@ -9,18 +9,15 @@ Desenvolver uma landing page profissional para a Imersão Presencial de Marca Pe
 - JavaScript para interatividade
 - [Sugestão] Alpine.js para interações simples (opcional)
 - [Sugestão] Favicon e SEO básico
+- Next.js para otimização e SEO
+- [Sugestão] React para componentização (opcional)
+- Typescript
+- Lucide para ícones
+- Shadcn-ui para componentes
 
 ## Estrutura de Pastas
-```
-imersao/
-├── public/           # Arquivos estáticos (imagens, favicon, etc)
-├── src/
-│   ├── styles/       # Arquivos CSS/Tailwind
-│   ├── js/           # Scripts JS
-│   └── pages/        # HTMLs principais
-├── README.md         # Documentação do projeto
-└── business-rules.md # Regras de negócios e padrões
-```
+
+Usar a melhor estrutura para o projeto em Next.js
 
 ## Padrões de Organização
 - **Separação de responsabilidades:**
@@ -42,13 +39,6 @@ imersao/
   - Meta tags essenciais
   - Títulos e descrições relevantes
 
-## Fluxo de Trabalho
-1. Definir estrutura de pastas
-2. Criar layout base (HTML)
-3. Adicionar estilos (Tailwind)
-4. Implementar interatividade (JS)
-5. Testar responsividade e acessibilidade
-6. Revisar SEO e performance
 
 ## Observações
 - Não misturar linguagens em arquivos
