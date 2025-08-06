@@ -90,3 +90,160 @@ html {
 ::-webkit-scrollbar-thumb:hover {
   background: #555;
 }
+
+/* Sonar/Radar Animation */
+.sonar-container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 800px;
+  height: 800px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.sonar-wave {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border: 2px solid rgba(59, 130, 246, 0.3);
+  border-radius: 50%;
+  animation: sonar-pulse 4s ease-out infinite;
+}
+
+.sonar-wave:nth-child(1) {
+  animation-delay: 0s;
+}
+
+.sonar-wave:nth-child(2) {
+  animation-delay: 1s;
+}
+
+.sonar-wave:nth-child(3) {
+  animation-delay: 2s;
+}
+
+.sonar-wave:nth-child(4) {
+  animation-delay: 3s;
+}
+
+@keyframes sonar-pulse {
+  0% {
+    width: 0;
+    height: 0;
+    opacity: 1;
+    border-width: 3px;
+  }
+  50% {
+    opacity: 0.6;
+    border-width: 2px;
+  }
+  100% {
+    width: 800px;
+    height: 800px;
+    opacity: 0;
+    border-width: 1px;
+  }
+}
+
+/* Radar sweep animation */
+.radar-container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 600px;
+  height: 600px;
+  border: 1px solid rgba(59, 130, 246, 0.2);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.radar-sweep {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 2px;
+  height: 300px;
+  background: linear-gradient(to bottom, rgba(59, 130, 246, 0.8), transparent);
+  transform-origin: bottom center;
+  transform: translate(-50%, -100%) rotate(0deg);
+  animation: radar-rotate 6s linear infinite;
+}
+
+@keyframes radar-rotate {
+  0% {
+    transform: translate(-50%, -100%) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(-50%, -100%) rotate(360deg);
+    opacity: 1;
+  }
+}
+
+/* Radar grid lines */
+.radar-grid {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 600px;
+  height: 600px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.radar-circle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border: 1px solid rgba(59, 130, 246, 0.15);
+  border-radius: 50%;
+}
+
+.radar-circle:nth-child(1) {
+  width: 150px;
+  height: 150px;
+}
+
+.radar-circle:nth-child(2) {
+  width: 300px;
+  height: 300px;
+}
+
+.radar-circle:nth-child(3) {
+  width: 450px;
+  height: 450px;
+}
+
+.radar-circle:nth-child(4) {
+  width: 600px;
+  height: 600px;
+}
+
+/* Radar cross lines */
+.radar-line {
+  position: absolute;
+  background: rgba(59, 130, 246, 0.15);
+}
+
+.radar-line.horizontal {
+  top: 50%;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  transform: translateY(-50%);
+}
+
+.radar-line.vertical {
+  left: 50%;
+  top: 0;
+  width: 1px;
+  height: 100%;
+  transform: translateX(-50%);
+}

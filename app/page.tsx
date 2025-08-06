@@ -51,6 +51,27 @@ export default function Home() {
       {/* Hero Section */}
       <section className="min-h-screen flex items-center justify-center bg-slate-900 text-white relative overflow-hidden">
         <div className="absolute inset-0 bg-slate-900/40"></div>
+        
+        {/* Sonar/Radar Animation */}
+        <div className="sonar-container">
+          <div className="sonar-wave"></div>
+          <div className="sonar-wave"></div>
+          <div className="sonar-wave"></div>
+          <div className="sonar-wave"></div>
+        </div>
+        
+        <div className="radar-container">
+          <div className="radar-grid">
+            <div className="radar-circle"></div>
+            <div className="radar-circle"></div>
+            <div className="radar-circle"></div>
+            <div className="radar-circle"></div>
+            <div className="radar-line horizontal"></div>
+            <div className="radar-line vertical"></div>
+          </div>
+          <div className="radar-sweep"></div>
+        </div>
+        
         <div className="container mx-auto px-6 text-center relative z-10 animate-fade-in">
           <h1 className="text-5xl md:text-7xl font-bold mb-6 text-white">
             PERSONAL AUTHORITY
