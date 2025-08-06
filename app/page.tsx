@@ -108,7 +108,7 @@ export default function Home() {
       </section>
 
       {/* Lead Section */}
-      <section id="lead" className="py-20 bg-white">
+      <section id="lead" className="py-20 bg-white max-w-7xl mx-auto">
         <div className="container mx-auto px-6">
           <div className="text-center mb-16 animate-fade-in">
             <h2 className="text-4xl md:text-5xl font-bold mb-6 text-gray-900">
@@ -283,6 +283,74 @@ export default function Home() {
             <p className="text-gray-600 mt-4">
               Junte-se aos tatuadores que estão transformando seguidores em clientes pagantes
             </p>
+          </div>
+        </div>
+      </section>
+
+      {/* About Raphael Saru Section */}
+      <section className="py-20 bg-slate-900">
+        <div className="container mx-auto px-6">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl md:text-5xl font-bold mb-6 text-white">
+              Idealizador da imersão
+            </h2>
+            <div className="w-24 h-1 bg-blue-600 mx-auto"></div>
+          </div>
+
+          <div className="grid lg:grid-cols-2 gap-12 items-center max-w-6xl mx-auto">
+            {/* Content */}
+            <div className="text-white">
+              <h3 className="text-3xl font-bold mb-6 text-blue-400">Raphael Saru</h3>
+              
+              <p className="text-lg mb-6 leading-relaxed">
+                Depois de mais de 12 anos no marketing digital, desde 2013, passando por sócio-fundador de empresas, desenvolvimento de estratégias de branding e criação de métodos próprios, resolvi unir toda minha experiência com o poder da inteligência artificial para entregar resultados ainda mais estratégicos em posicionamento e comunicação.
+              </p>
+
+              <div className="space-y-6">
+                <div className="flex items-start gap-4">
+                  <div className="w-2 h-2 bg-blue-600 rounded-full mt-3 flex-shrink-0"></div>
+                  <div>
+                    <h4 className="font-bold text-lg mb-2">Empresário Digital</h4>
+                    <p className="text-gray-300">
+                      Trajetória sólida desde 2013, tendo co-fundado empresas como Projeto Tattoo, DNA4 e participado como mentor na mentoria 10x Pro para tatuadores.
+                    </p>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-4">
+                  <div className="w-2 h-2 bg-blue-600 rounded-full mt-3 flex-shrink-0"></div>
+                  <div>
+                    <h4 className="font-bold text-lg mb-2">Especialista em Branding e Posicionamento</h4>
+                    <p className="text-gray-300">
+                      Experiência na criação completa de branding pessoal, autoridade digital e estratégias de publicidade/marketing.
+                    </p>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-4">
+                  <div className="w-2 h-2 bg-blue-600 rounded-full mt-3 flex-shrink-0"></div>
+                  <div>
+                    <h4 className="font-bold text-lg mb-2">Atuação no Mercado da Tatuagem</h4>
+                    <p className="text-gray-300">
+                      Atua no mercado da tatuagem desde 2002, participando de convenções e ajudando artistas diretamente a se posicionarem e consolidarem suas carreiras por meio da comunicação.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Image */}
+            <div className="relative">
+              <div className="relative z-10">
+                <img 
+                  src="/images/rapha-saru.webp" 
+                  alt="Raphael Saru" 
+                  className="w-full max-w-md mx-auto rounded-2xl shadow-2xl"
+                />
+              </div>
+              {/* Background decoration */}
+              <div className="absolute inset-0 bg-gradient-to-br from-blue-600/20 to-purple-600/20 rounded-2xl transform rotate-3 scale-105"></div>
+            </div>
           </div>
         </div>
       </section>
