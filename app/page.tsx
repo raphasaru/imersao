@@ -65,14 +65,14 @@ export default function Home() {
             </div>
             <div className="flex items-center gap-2 text-slate-300">
               <Calendar className="w-5 h-5 text-blue-400" />
-              <span>25 e 26 de Janeiro de 2025</span>
+              <span>04 e 05 de Outubro de 2025</span>
             </div>
           </div>
           <button 
-            onClick={() => scrollToSection('pricing')}
+            onClick={() => scrollToSection('lead')}
             className="bg-blue-600 hover:bg-blue-700 text-white font-bold py-4 px-8 rounded-lg text-lg shadow-xl transform hover:scale-105 transition-all duration-300"
           >
-            GARANTIR MINHA VAGA AGORA
+            QUERO SABER MAIS!
           </button>
         </div>
       </section>
@@ -80,11 +80,11 @@ export default function Home() {
       {/* Lead Section */}
       <section id="lead" className="py-20 bg-white">
         <div className="container mx-auto px-6">
-          <div className="max-w-4xl mx-auto text-center mb-16 animate-fade-in">
+          <div className="text-center mb-16 animate-fade-in">
             <h2 className="text-4xl md:text-5xl font-bold mb-6 text-gray-900">
               Você tem uma arte incrível, mas ninguém te conhece?
             </h2>
-            <p className="text-xl text-gray-600 leading-relaxed">
+            <p className="text-xl text-gray-600 leading-relaxed max-w-4xl mx-auto">
               O problema não é sua técnica. É que você ainda não construiu uma <strong>marca pessoal forte</strong> que te posicione como referência no mercado.
             </p>
           </div>
@@ -113,8 +113,8 @@ export default function Home() {
             </div>
           </div>
 
-          <div className="max-w-4xl mx-auto">
-            <div className="bg-white p-8 md:p-12 mb-12">
+          <div>
+            <div className="bg-white p-8 md:p-12 mb-12 max-w-6xl mx-auto">
               <p className="text-lg md:text-xl leading-relaxed text-gray-700 mb-6">
                 No mundo digital, <strong>talento técnico não é mais suficiente</strong>. Enquanto muitos tatuadores competem por preço e dependem apenas de indicações e anúncios, os profissionais que se destacam construíram algo muito mais valioso: <strong>uma marca pessoal sólida</strong>.
               </p>
@@ -163,7 +163,7 @@ export default function Home() {
             </div>
 
             {/* Why Presential */}
-            <div className="bg-slate-800 rounded-xl p-8 md:p-12 text-white mb-16 shadow-xl">
+            <div className="bg-slate-800 rounded-xl p-8 md:p-12 text-white mb-16 shadow-xl max-w-6xl mx-auto">
               <h3 className="text-3xl md:text-4xl font-bold mb-6 text-center flex items-center justify-center gap-3">
                 <Zap className="w-8 h-8 text-blue-400" />
                 Por que presencial faz TODA a diferença?
@@ -209,7 +209,7 @@ export default function Home() {
             </div>
 
             {/* Target Audience */}
-            <div className="bg-white rounded-2xl shadow-xl p-8 md:p-12 mb-12">
+            <div className="bg-white rounded-2xl shadow-xl p-8 md:p-12 mb-12 max-w-6xl mx-auto">
               <h3 className="text-2xl md:text-3xl font-bold mb-8 text-center text-gray-900">
                 Esta imersão é para você se você:
               </h3>
@@ -231,7 +231,7 @@ export default function Home() {
             </div>
 
             {/* Result */}
-            <div className="text-center bg-slate-800 border border-slate-700 rounded-2xl p-8 md:p-12 text-white">
+            <div className="text-center bg-slate-800 border border-slate-700 rounded-2xl p-8 md:p-12 text-white max-w-6xl mx-auto">
               <div className="flex items-center justify-center mb-4">
                 <Award className="w-8 h-8 text-blue-400 mr-3" />
                 <h3 className="text-2xl md:text-3xl font-bold">O resultado?</h3>
@@ -349,33 +349,6 @@ export default function Home() {
             </div>
           </div>
 
-          {/* Comparison Table */}
-          <div className="max-w-2xl mx-auto mb-12">
-            <div className="bg-white rounded-xl shadow-lg overflow-hidden">
-              <div className="bg-gray-50 px-6 py-4">
-                <h4 className="text-xl font-bold text-center text-gray-900 flex items-center justify-center gap-2">
-                  <Target className="w-5 h-5 text-blue-600" />
-                  COMPARE OS PLANOS
-                </h4>
-              </div>
-              <div className="p-6">
-                <div className="grid grid-cols-3 gap-4 text-center">
-                  <div className="font-semibold text-gray-900"></div>
-                  <div className="font-semibold text-gray-900">SINGLE</div>
-                  <div className="font-semibold text-gray-900">DUO</div>
-                  
-                  <div className="text-gray-700">Preço por pessoa</div>
-                  <div className="font-bold text-gray-900">R$ 897</div>
-                  <div className="font-bold text-green-600">R$ 697</div>
-                  
-                  <div className="text-gray-700">Economia</div>
-                  <div className="text-gray-500">-</div>
-                  <div className="font-bold text-green-600">R$ 200 por pessoa</div>
-                </div>
-              </div>
-            </div>
-          </div>
-
           {/* Urgency */}
           <div className="bg-slate-800 rounded-xl p-8 md:p-12 text-white text-center shadow-xl">
             <h3 className="text-3xl md:text-4xl font-bold mb-6 flex items-center justify-center gap-3">
@@ -383,10 +356,10 @@ export default function Home() {
               ATENÇÃO: Desconto por tempo limitado!
             </h3>
             <p className="text-xl mb-6">
-              Este valor promocional é válido apenas até <strong>31 de dezembro de 2024</strong>
+              Este valor promocional é válido apenas até <strong>20 de agosto de 2025</strong>
             </p>
             <p className="text-lg mb-8">
-              Após essa data, o investimento volta para o valor normal de <span className="line-through">R$ 1.297</span>
+              Após essa data, o investimento volta para o valor normal de <strong>R$ 1.297</strong>
             </p>
             <div className="grid md:grid-cols-3 gap-6">
               <div className="bg-slate-700 rounded-xl p-6">
