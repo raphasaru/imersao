@@ -50,7 +50,16 @@ export default function Home() {
     <main className="min-h-screen bg-white">
       {/* Hero Section */}
       <section className="min-h-screen flex items-center justify-center bg-slate-900 text-white relative overflow-hidden">
-        <div className="absolute inset-0 bg-slate-900/40"></div>
+        {/* Background Image */}
+        <div 
+          className="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-20"
+          style={{
+            backgroundImage: "url('/images/hero-map-background.png')"
+          }}
+        ></div>
+        
+        {/* Overlay */}
+        <div className="absolute inset-0 bg-slate-900/60"></div>
         
         {/* Sonar/Radar Animation */}
         <div className="sonar-container">
