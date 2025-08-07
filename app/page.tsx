@@ -115,7 +115,7 @@ export default function Home() {
               Você tem uma arte incrível, mas ninguém te conhece?
             </h2>
             <p className="text-xl text-gray-600 leading-relaxed max-w-4xl mx-auto">
-              O problema não é sua técnica. É que você ainda não construiu uma <strong>marca pessoal forte</strong> que te posicione como referência no mercado.
+              O problema não é sua técnica. É que você ainda não construiu uma <strong>marca pessoal forte</strong> que te posicione corretamente no mercado.
             </p>
           </div>
 
@@ -125,21 +125,21 @@ export default function Home() {
                 <Target className="w-8 h-8 text-blue-600" />
               </div>
               <h3 className="text-2xl font-bold mb-4 text-gray-900">Posicionamento Estratégico</h3>
-              <p className="text-gray-600">Aprenda a se posicionar como autoridade no seu nicho e atrair os clientes certos</p>
+              <p className="text-gray-600">Aprenda a se posicionar, aumentar seu alcance e atrair os clientes certos</p>
             </div>
             <div className="text-center p-8 rounded-xl bg-slate-50 border border-slate-200 shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
               <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
                 <TrendingUp className="w-8 h-8 text-blue-600" />
               </div>
               <h3 className="text-2xl font-bold mb-4 text-gray-900">Crescimento Orgânico</h3>
-              <p className="text-gray-600">Estratégias comprovadas para crescer nas redes sociais sem depender de sorte</p>
+              <p className="text-gray-600">Estratégias comprovadas para crescer nas redes sociais sem depender de sorte ou viralização</p>
             </div>
             <div className="text-center p-8 rounded-xl bg-slate-50 border border-slate-200 shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
               <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
                 <Award className="w-8 h-8 text-blue-600" />
               </div>
               <h3 className="text-2xl font-bold mb-4 text-gray-900">Autoridade Digital</h3>
-              <p className="text-gray-600">Construa uma reputação sólida que faz clientes te procurarem</p>
+              <p className="text-gray-600">Construa uma reputação sólida capaz de criar valor na percepção da sua audiência</p>
             </div>
           </div>
 
@@ -148,8 +148,11 @@ export default function Home() {
               <p className="text-lg md:text-xl leading-relaxed text-gray-700 mb-6">
                 No mundo digital, <strong>talento técnico não é mais suficiente</strong>. Enquanto muitos tatuadores competem por preço e dependem apenas de indicações e anúncios, os profissionais que se destacam construíram algo muito mais valioso: <strong>uma marca pessoal sólida</strong>.
               </p>
+              <p className="text-lg md:text-xl leading-relaxed text-gray-700 mb-6">
+                <strong>Marca pessoal</strong> é a percepção consistente que as pessoas têm sobre você como profissional. É o que faz um cliente escolher especificamente você, independente de preço, o que está em jogo aqui é o valor que as pessoas enxergam.
+              </p>
               <p className="text-lg md:text-xl leading-relaxed text-gray-700">
-                <strong>Marca pessoal</strong> é a percepção consistente que as pessoas têm sobre você como profissional. É o que faz um cliente escolher especificamente o seu trabalho, mesmo pagando mais caro. Construir sua marca pessoal da maneira correta te dá uma vantagem que chega a parecer até injusta, pois além de aumentar o valor que as pessoas enxergam no seu trabalho, é algo impossível de ser copiado, você é único(a).
+                Construir sua marca pessoal da maneira correta te dá uma vantagem que chega a parecer até injusta, pois além de aumentar o valor que as pessoas enxergam no seu trabalho, é algo impossível de ser copiado, você é único(a).
               </p>
             </div>
 
@@ -213,8 +216,8 @@ export default function Home() {
                     <Users className="w-6 h-6 text-white" />
                   </div>
                   <div>
-                    <h4 className="text-xl font-semibold mb-2">Networking Real</h4>
-                    <p className="text-slate-300">Conexões genuínas com outros tatuadores que pensam como você.</p>
+                    <h4 className="text-xl font-semibold mb-2">Mundo Real</h4>
+                    <p className="text-slate-300">Análise de casos reais dos participantes para corrigir erros e melhorar a marca pessoal.</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-4">
@@ -223,7 +226,7 @@ export default function Home() {
                   </div>
                   <div>
                     <h4 className="text-xl font-semibold mb-2">Implementação Imediata</h4>
-                    <p className="text-slate-300">Você sai da imersão com estratégias prontas para aplicar no mesmo dia.</p>
+                    <p className="text-slate-300">Você sai da imersão com o conhecimento necessário para aplicar as estratégias.</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-4">
@@ -232,7 +235,7 @@ export default function Home() {
                   </div>
                   <div>
                     <h4 className="text-xl font-semibold mb-2">Mentoria Direta</h4>
-                    <p className="text-slate-300">Acesso direto ao mentor para tirar dúvidas específicas do seu negócio.</p>
+                    <p className="text-slate-300">Acesso direto ao mentor para tirar dúvidas específicas do seu caso durante a imersão.</p>
                   </div>
                 </div>
               </div>
@@ -241,12 +244,12 @@ export default function Home() {
             {/* Target Audience */}
             <div className="bg-white rounded-2xl shadow-xl p-8 md:p-12 mb-12 max-w-6xl mx-auto">
               <h3 className="text-2xl md:text-3xl font-bold mb-8 text-center text-gray-900">
-                Esta imersão é para você se você:
+                Esta imersão é para você que:
               </h3>
               <div className="grid md:grid-cols-2 gap-4">
                 {[
                   "Quer se tornar referência no seu nicho e região",
-                  "Está cansado de competir disputar mercado na luta dos preços",
+                  "Está cansado de disputar mercado na luta dos preços",
                   "Tem talento, mas sente que não consegue comunicar seu valor",
                   "Quer uma agenda que não dependa de promoções",
                   "Busca independência de terceiros para conseguir clientes",
@@ -280,9 +283,7 @@ export default function Home() {
                 <Target className="w-6 h-6" />
                 QUERO CONSTRUIR MINHA AUTORIDADE
               </button>
-            <p className="text-gray-600 mt-4">
-              Junte-se aos tatuadores que estão transformando seguidores em clientes pagantes
-            </p>
+
           </div>
         </div>
       </section>
@@ -362,9 +363,6 @@ export default function Home() {
             <h2 className="text-4xl md:text-5xl font-bold mb-6 text-gray-900">
               Escolha seu investimento
             </h2>
-            <p className="text-xl text-gray-600">
-              Duas opções pensadas para diferentes perfis de tatuadores
-            </p>
           </div>
 
           <div className="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto mb-16">
@@ -374,7 +372,7 @@ export default function Home() {
                 <h3 className="text-2xl font-bold text-gray-900 mb-2">SINGLE</h3>
                 <p className="text-gray-600 mb-6">Para quem vai sozinho</p>
                 <div className="text-5xl font-bold text-gray-900 mb-2">R$ 897</div>
-                <p className="text-gray-500">à vista no PIX</p>
+            
               </div>
               <ul className="space-y-4 mb-8">
                 <li className="flex items-center gap-3">
@@ -383,19 +381,15 @@ export default function Home() {
                 </li>
                 <li className="flex items-center gap-3">
                   <CheckCircle className="w-5 h-5 text-blue-600" />
-                  <span>Material didático exclusivo</span>
+                  <span>Material digital exclusivo</span>
                 </li>
                 <li className="flex items-center gap-3">
                   <CheckCircle className="w-5 h-5 text-blue-600" />
-                  <span>Coffee break e almoço inclusos</span>
+                  <span>Certificado de conclusão</span>
                 </li>
                 <li className="flex items-center gap-3">
                   <CheckCircle className="w-5 h-5 text-blue-600" />
-                  <span>Certificado de participação</span>
-                </li>
-                <li className="flex items-center gap-3">
-                  <CheckCircle className="w-5 h-5 text-blue-600" />
-                  <span>Grupo VIP no WhatsApp</span>
+                  <span>Grupo VIP no WhatsApp por 7 dias</span>
                 </li>
               </ul>
               <button className="w-full bg-slate-700 hover:bg-slate-800 text-white font-bold py-4 text-lg rounded-lg">
@@ -413,7 +407,7 @@ export default function Home() {
                 <h3 className="text-2xl font-bold mb-2">DUO</h3>
                 <p className="text-blue-100 mb-6">Para quem vai acompanhado</p>
                 <div className="text-5xl font-bold mb-2">R$ 697</div>
-                <p className="text-blue-200">cada pessoa à vista no PIX</p>
+                <p className="text-blue-200">cada pessoa</p>
               </div>
               <ul className="space-y-4 mb-8 text-white">
                 <li className="flex items-center gap-3">
@@ -422,19 +416,15 @@ export default function Home() {
                 </li>
                 <li className="flex items-center gap-3">
                   <CheckCircle className="w-5 h-5 text-blue-200" />
-                  <span>Material didático exclusivo</span>
+                  <span>Material digital exclusivo</span>
                 </li>
                 <li className="flex items-center gap-3">
                   <CheckCircle className="w-5 h-5 text-blue-200" />
-                  <span>Coffee break e almoço inclusos</span>
+                  <span>Certificado de conclusão</span>
                 </li>
                 <li className="flex items-center gap-3">
                   <CheckCircle className="w-5 h-5 text-blue-200" />
-                  <span>Certificado de participação</span>
-                </li>
-                <li className="flex items-center gap-3">
-                  <CheckCircle className="w-5 h-5 text-blue-200" />
-                  <span>Grupo VIP no WhatsApp</span>
+                  <span>Grupo VIP no WhatsApp por 7 dias</span>
                 </li>
                 <li className="flex items-center gap-3">
                   <DollarSign className="w-5 h-5 text-blue-200" />
@@ -448,7 +438,7 @@ export default function Home() {
           </div>
 
           {/* Urgency */}
-          <div className="bg-slate-800 rounded-xl p-8 md:p-12 text-white text-center shadow-xl">
+          <div className="bg-slate-800 rounded-xl p-8 md:p-12 text-white text-center shadow-xl max-w-6xl mx-auto">
             <h3 className="text-3xl md:text-4xl font-bold mb-6 flex items-center justify-center gap-3">
               <AlertCircle className="w-8 h-8 text-red-400" />
               ATENÇÃO: Desconto por tempo limitado!
@@ -457,7 +447,7 @@ export default function Home() {
               Este valor promocional é válido apenas até <strong>20 de agosto de 2025</strong>
             </p>
             <p className="text-lg mb-8">
-              Após essa data, o investimento volta para o valor normal de <strong>R$ 1.297</strong>
+              Após essa data, o investimento volta para o valor normal de <strong>R$ 1.297,00</strong>
             </p>
             <div className="grid md:grid-cols-3 gap-6">
               <div className="bg-slate-700 rounded-xl p-6">
@@ -606,13 +596,6 @@ export default function Home() {
       {/* Final CTA */}
       <section className="py-20 bg-slate-900 text-white">
         <div className="container mx-auto px-6 text-center">
-          <h2 className="text-4xl md:text-5xl font-bold mb-6">
-            Sua jornada para se tornar uma autoridade digital começa agora
-          </h2>
-          <p className="text-xl mb-8 max-w-3xl mx-auto text-slate-300">
-            Não deixe que mais um ano passe sem construir a marca pessoal que você merece. 
-            Suas habilidades são incríveis, agora é hora de mostrar isso para o mundo.
-          </p>
           <button 
             onClick={() => scrollToSection('pricing')}
             className="bg-blue-600 hover:bg-blue-700 text-white font-bold py-6 px-12 rounded-lg text-xl shadow-xl transform hover:scale-105 transition-all duration-300 flex items-center gap-3 mx-auto"
@@ -626,55 +609,19 @@ export default function Home() {
       {/* Footer */}
       <footer className="bg-slate-800 text-white py-12">
         <div className="container mx-auto px-6">
-          <div className="grid md:grid-cols-3 gap-8 mb-8">
-            <div>
-              <h3 className="text-2xl font-bold mb-4">Personal Authority</h3>
-              <p className="text-slate-300">
-                Transformando tatuadores em autoridades digitais desde 2024.
-              </p>
+           <div className="mb-8 flex items-center justify-center gap-6 flex-wrap">
+            <div className="flex items-center gap-2 text-slate-300">
+              <MapPin className="w-5 h-5 text-blue-400" />
+              <span>São Paulo - SP</span>
             </div>
-            <div>
-              <h4 className="text-lg font-semibold mb-4">Contato</h4>
-              <div className="space-y-2">
-                <div className="flex items-center gap-2 text-slate-300">
-                  <Phone className="w-4 h-4 text-blue-400" />
-                  <span>(11) 99999-9999</span>
-                </div>
-                <div className="flex items-center gap-2 text-slate-300">
-                  <Mail className="w-4 h-4 text-blue-400" />
-                  <span>contato@personalauthority.com.br</span>
-                </div>
-                <div className="flex items-center gap-2 text-slate-300">
-                  <Instagram className="w-4 h-4 text-blue-400" />
-                  <span>@personalauthority</span>
-                </div>
-              </div>
-            </div>
-            <div>
-              <h4 className="text-lg font-semibold mb-4">Evento</h4>
-              <div className="space-y-2 text-slate-300">
-                <div className="flex items-center gap-2">
-                  <Calendar className="w-4 h-4 text-blue-400" />
-                  <span>25 e 26 de Janeiro de 2025</span>
-                </div>
-                <div className="flex items-center gap-2">
-                  <MapPin className="w-4 h-4 text-blue-400" />
-                  <span>São Paulo - SP</span>
-                </div>
-                <div className="flex items-center gap-2">
-                  <Clock className="w-4 h-4 text-blue-400" />
-                  <span>8h às 18h</span>
-                </div>
-              </div>
+            <div className="flex items-center gap-2 text-slate-300">
+              <Calendar className="w-5 h-5 text-blue-400" />
+              <span>04 e 05 de Outubro de 2025</span>
             </div>
           </div>
           <div className="border-t border-slate-700 pt-8 text-center">
             <p className="text-slate-400 mb-4">
-              © 2024 Personal Authority. Todos os direitos reservados.
-            </p>
-            <p className="text-lg font-semibold text-blue-400">
-              P.S.: Lembre-se, o tempo é o único recurso que você não pode recuperar. 
-              Invista em você mesmo hoje e colha os frutos por toda sua carreira.
+              © 2025 Personal Authority. Todos os direitos reservados.
             </p>
           </div>
         </div>
